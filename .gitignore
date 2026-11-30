@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# generated when the scripts run
+session1_foundation_model/outputs/
+session1_foundation_model/checkpoints/

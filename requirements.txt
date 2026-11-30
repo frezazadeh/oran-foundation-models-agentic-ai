@@ -1,0 +1,7 @@
+# Part 1 - foundation model
+torch>=2.0
+numpy
+matplotlib
+
+# Part 2 - only step 05 (LLM brain) needs this
+openai
